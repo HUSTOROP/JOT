@@ -1,0 +1,167 @@
+{
+  "samples": [
+    {
+      "image": "01.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "d501e00e8d3009cf52e497732a87e2691efe2fc374795cb6b516374859102f88",
+      "reference_heatmap_rgb_sha256": "8a609d8b8dfaeae103f5639cac6f1f7b6bcd64f4d0ccf79a24a705475f827b74"
+    },
+    {
+      "image": "02.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "939f24d27840a437d7c8dbb2dd6ba520e344285081518c2317ad0a634ef504bd",
+      "reference_heatmap_rgb_sha256": "b062906c1db984bcd400766fb2d32e3e705cb8125527beaa8ceced32ca279c91"
+    },
+    {
+      "image": "03.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "af516f1de29d96ab28d1652820c3837db36abc897f0a3673a946421b65f66841",
+      "reference_heatmap_rgb_sha256": "e7fa2b7f7feabe69b5ea47a83574afa23722c471d65ddee3e00bab8aee51bb33"
+    },
+    {
+      "image": "04.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "69d96cd156431f0b66ddb9e0314fc0ff5f82b4dabcddd699ac2c6177f05cd560",
+      "reference_heatmap_rgb_sha256": "f6c2756169cefd48be494186ba82319d3049847921cc99fe6a9efeb1452071ff"
+    },
+    {
+      "image": "05.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "470d7665cc744ac9d70fbe22834c55cb4768423e70fe4d9f92f0380fc5976c13",
+      "reference_heatmap_rgb_sha256": "21332fb09dc81881f2c5ccfe7147027178ad52bb01e2247b5dab9c5a178ea5c2"
+    },
+    {
+      "image": "06.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "d71c6079df8a86fd994160ddb11022330275d4d5575a8109052176588fdad546",
+      "reference_heatmap_rgb_sha256": "fbef0fadb16b6bf5a4c59e9cc4f0fa3d2f1f219a881c9fb4516cbb71caddec61"
+    },
+    {
+      "image": "07.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "61541bdce94bcaaa43dd1539e45854d0879510f2cb422b1acd583c80734b1e5b",
+      "reference_heatmap_rgb_sha256": "540f365e03a7164917eb896241d2a5e96f9c1ea751e34a0499af919390c86a86"
+    },
+    {
+      "image": "08.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "500aa8838c385cab3cd5a721755165980d6a20d2f85e818d790ddf647eb1ae53",
+      "reference_heatmap_rgb_sha256": "e16b0a31737624e6804edad869878b099d321ec368b3b3440e5bd8f087414c8d"
+    },
+    {
+      "image": "09.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "361f3623ac00e1e42814e9efb9271f23f1e730324994ae5c7a3328129d3b8754",
+      "reference_heatmap_rgb_sha256": "40c1732254f06f3f5e7c6b9e100a2477386754c64e6b8d4f86bff9949a345bc6"
+    },
+    {
+      "image": "10.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "19f2809f40dc7c4ecbd4937d594ef8e84e017205a4e141627265e1d82d2a824f",
+      "reference_heatmap_rgb_sha256": "f7a0399bfd5e242b44273197d17f846078fc2815ffac7fb93d9e85e38d6bd0b0"
+    },
+    {
+      "image": "11.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "e27ace774107615c82a5f614217b5afe639212341a48df66b0c54183f2b4cdbe",
+      "reference_heatmap_rgb_sha256": "26accdecdf1eac9106cc9a082132a57d1d7ba706d0b3812355694fe3f37a8555"
+    },
+    {
+      "image": "12.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "00bcab5f94f50065d7ce16f9d0375219b22847b0a8cbe5134203c8e7891b4035",
+      "reference_heatmap_rgb_sha256": "cce8fa4682266f091e549f700b62bdaa813acb8d030b8cb58730889ba2265f82"
+    },
+    {
+      "image": "13.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "66bbf7ef2e678ef81ed5b42ea968d50c23b4c324e3040dec62035c5db3348460",
+      "reference_heatmap_rgb_sha256": "9c820db88830f1aea7fdcdc2b6521e27ab388ce6a68d3bea49d1476587a48401"
+    },
+    {
+      "image": "14.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "34a23dace36ec77e3888a8a7ea3f8d33cd567538162fea43ccf7c6c192847cf3",
+      "reference_heatmap_rgb_sha256": "c305cb34e27c2e6794acb5aab5e2e2a51b4c0a078e97972d61f39e9df94faf82"
+    },
+    {
+      "image": "15.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "41860591577fb8d1ce77e235a8a8b6da4300bc202940f781ab09d15425b77992",
+      "reference_heatmap_rgb_sha256": "856475b14a306014534ce639d2f42fe247a8872d1b5cb917ab73318b5c8137a1"
+    },
+    {
+      "image": "16.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "0bbb062969f91f22ec8812bb590582f0c8a236c13f663ca7f34d6f3d478842a1",
+      "reference_heatmap_rgb_sha256": "0c5e21eadf837077d5e2d18bf4d64f0c0d661c4cd3cdfc5eead0149735755a99"
+    },
+    {
+      "image": "17.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "9af31bc3be35bd3ae3052f9dcc44b24d6aeba454aec5f37e92f750235098b773",
+      "reference_heatmap_rgb_sha256": "c6fe813d7ac2c69340204c186f5f9fba77b699a6ba1b4cd57063a70c68a2b3a4"
+    },
+    {
+      "image": "18.jpg",
+      "size": [
+        640,
+        480
+      ],
+      "sha256": "baf49a909858e59d149dda2d1d0ef540427d05609f54fd55fa412a45ab53d507",
+      "reference_heatmap_rgb_sha256": "a10c05b14c240c5475d90f2b3946123c6251403bb987a1f58850d0dc0f01e398"
+    }
+  ],
+  "reference_heatmaps": "JOT 20+8, PyTorch 2.9.1+cu130, BF16 with CUDA graph replay"
+}

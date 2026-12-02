@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jot-tactile-anomaly"
+version = "2.0.0"
+description = "Single-frame tactile anomaly detection with intrinsic prototypes and normal context"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.6,<3",
+    "numpy>=2.0,<3",
+    "scipy>=1.13,<2",
+    "Pillow>=10.3",
+    "opencv-python-headless>=4.9,<5",
+]
+
+[project.optional-dependencies]
+eval = ["scikit-learn>=1.5,<2"]
+
+[project.scripts]
+jot = "jot.__main__:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["jot*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+jot = [
+    "weights/*.pth",
+    "weights/*.pth.xz",
+    "weights/*.json",
+    "examples/textures/*.jpg",
+    "examples/textures/*.json",
+    "_vendor/licenses/*.txt",
+]

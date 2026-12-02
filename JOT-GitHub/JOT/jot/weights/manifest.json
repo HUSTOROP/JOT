@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "backbone_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+  "sha256": {
+    "prototype_attention.pth": "49f285302ba0a79eb0c90e30327af4fdabf6d341d9194eb2e0901d413953dc56",
+    "prototype_mlp.pth": "daf6a8900fd9dd5bfeeec652bc9c72fe925f4fbcc9a4af8f89724154add018b9",
+    "context.pth": "f3ad245fbf4f956511c1626ad1f036765d1ee6873b8e97e9c064730ba3a6887e"
+  },
+  "training": {
+    "source": "HUST-Tac/smooth/Normal",
+    "prototype_images": 966,
+    "prototype_epochs": 20,
+    "prototype_batch_size": 16,
+    "prototype_optimizer_steps": 1200,
+    "context_images": 798,
+    "context_validation_captures": 28,
+    "context_epochs": 8,
+    "context_batch_size": 12,
+    "context_optimizer_steps": 536,
+    "context_split_seed": 714,
+    "context_corruptions": "paired-v1",
+    "original_prototype_checkpoint_sha256": "25f33684bcb09337be5456b78130ed9d34c46f8bf821a3c0ed997b47a5855b33",
+    "original_context_checkpoint_sha256": "18a7b57688e2de1caa356f2ea12e823d552f426445d6e1aab8404ded022ad946"
+  },
+  "inference": {
+    "model": "JOT",
+    "input_size": 504,
+    "orientations_degrees": [
+      0,
+      90
+    ],
+    "feature_grid": [
+      36,
+      36
+    ],
+    "context_gain": 0.2,
+    "surround_contrast_gain": 0.5,
+    "surround_sigma_native_pixels": 6.0,
+    "postprocess_sigma_native_pixels": 4.0
+  },
+  "encoding": "xz-byte-shuffle"
+}
